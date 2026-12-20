@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^6.2.0",
-    "@flydotio/dockerfile": "^0.7.10",
+    "@flydotio/dockerfile": "^0.7.16",
     "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "eslint-plugin-vuejs-accessibility": "^2.4.1",
